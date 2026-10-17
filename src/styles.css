@@ -389,7 +389,7 @@ h1 em, h2 em { color: #8a65a5; font-weight: 400; }
   .how-strip i { margin-top: -18px; width: 2px; height: 2px; }
   .category-section { padding-top: 28px; padding-bottom: 28px; scroll-margin-top: 90px; }
   .category-section > .eyebrow { text-align: left; font-size: 7px; margin-bottom: 14px; padding-left: 2px; }
-  .category-tabs { margin-right: -18px; padding-right: 18px; gap: 8px; }
+  .category-tabs { margin-right: 0; padding-right: 3px; gap: 8px; }
   .category-tab { min-width: 76px; min-height: 77px; gap: 9px; border-radius: 10px; }
   .category-tab span { font-size: 10px; }
   .category-tab svg { width: 20px; height: 20px; }
